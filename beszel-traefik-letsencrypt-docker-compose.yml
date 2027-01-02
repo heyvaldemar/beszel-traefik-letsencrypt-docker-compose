@@ -7,10 +7,10 @@
 # the pins from these lines — this block is the single source of truth.
 x-images:
   traefik: &traefik-image ${TRAEFIK_IMAGE_TAG:-traefik:${TRAEFIK_IMAGE_VERSION:-3.8@sha256:1701c98c915dcfb1e7b38d2aac9b0ac9e0383c7f6fbc5a41bea5a8b5bef183ec}}
-  beszel: &beszel-image ${BESZEL_IMAGE_TAG:-henrygd/beszel:${BESZEL_IMAGE_VERSION:-0.21.2@sha256:b0be90bd4aee2993fde763032a5098ce4386fba43cfe5031ec017b8d9e8c97a2}}
+  beszel: &beszel-image ${BESZEL_IMAGE_TAG:-henrygd/beszel:${BESZEL_IMAGE_VERSION:-0.22.0@sha256:656c76dd6673ad5ae6455b1eb467f681145822bcaa9269bf7c6841e6241a9fe4}}
   # The -alpine variant, and it is not interchangeable with the default. See
   # the agent service below.
-  agent: &agent-image ${BESZEL_AGENT_IMAGE_TAG:-henrygd/beszel-agent:${BESZEL_AGENT_IMAGE_VERSION:-0.21.2-alpine@sha256:2ea69d4c9a6690d07368d50762cf606281d96b447cdd411855c87ff4027465d9}}
+  agent: &agent-image ${BESZEL_AGENT_IMAGE_TAG:-henrygd/beszel-agent:${BESZEL_AGENT_IMAGE_VERSION:-0.22.0-alpine@sha256:9664731258e15bc6f7b40d876b6326ae8dac638c028afca4575e898b9bde5bef}}
   dockerproxy: &dockerproxy-image ${BESZEL_DOCKERPROXY_IMAGE_TAG:-ghcr.io/tecnativa/docker-socket-proxy:${BESZEL_DOCKERPROXY_IMAGE_VERSION:-v0.5.0@sha256:1f5038b54f06c3e18422902cf00ba21803d1c97805aae032e5e6673d532d3459}}
   backups: &backups-image ${BESZEL_BACKUPS_IMAGE_TAG:-alpine:${BESZEL_BACKUPS_IMAGE_VERSION:-3.22@sha256:bfe7ceb9f09ec0566c48fb93356e45a47a00be5a1dd14fa5b909e7709c66b034}}
 
